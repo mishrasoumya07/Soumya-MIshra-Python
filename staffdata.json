@@ -1,0 +1,12 @@
+[
+    {
+        "emp_name": "Rohan",
+        "emp_age": 33,
+        "emp_city": "Agra"
+    },
+    {
+        "emp_name": "Mohan",
+        "emp_age": 23,
+        "emp_city": "Agra"
+    }
+]
